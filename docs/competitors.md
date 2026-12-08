@@ -1,7 +1,7 @@
 # Other Swift libraries for the Bikram Sambat calendar
 
 Checked 2026-11-02 against GitHub, the Swift Package Index, CocoaPods and the swift-foundation
-sources. The selection follows [`shared/spec/BENCHMARK.md`](../shared/spec/BENCHMARK.md) section 7.
+sources. The selection follows the hub's [benchmark protocol](../shared/spec/BENCHMARK.md) section 7.
 Usage is GitHub stars plus dependents, read on 2026-11-02, and whether the package is in the Swift
 Package Index. The bar is 10 stars or a Swift Package Index entry, first release at least 12 months
 before 2026-11-02, a release or commit in the last 36 months, a license, not archived or deprecated,

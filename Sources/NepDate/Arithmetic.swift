@@ -51,7 +51,7 @@ extension NepaliDate {
     return NepaliDate(serial: Int32(truncatingIfNeeded: current + days))
   }
 
-  /// The signed number of days from this date to `other`: positive when `other` is later (D-07).
+  /// The signed number of days from this date to `other`: positive when `other` is later.
   ///
   /// - Parameter other: The date to count to.
   /// - Returns: `other` minus this date, in days.
@@ -218,7 +218,7 @@ extension NepaliDate {
     date.advanced(by: days)
   }
 
-  /// The calendar breakdown from `rhs` to `lhs`, positive when `lhs` is later (D-07).
+  /// The calendar breakdown from `rhs` to `lhs`, positive when `lhs` is later.
   ///
   /// The C# `DateTime` operator returns `lhs - rhs`; this operator keeps that direction, while
   /// ``days(until:)`` counts the other way. The result's ``DateDiff/totalDays`` is `lhs - rhs`.

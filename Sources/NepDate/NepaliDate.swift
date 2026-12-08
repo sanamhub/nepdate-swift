@@ -1,8 +1,8 @@
 /// A Bikram Sambat date from BS 1901-01-01 to 2199-12-30 (AD 1844-04-11 to 2143-04-15).
 ///
-/// Every value is a valid date: the initialisers throw instead of building an invalid one (D-01).
+/// Every value is a valid date: the initialisers throw instead of building an invalid one.
 /// The value is 8 bytes and holds both the day count since BS 1901-01-01 and the year, month and
-/// day, so conversions and comparisons read no table (ADR-0002 §1).
+/// day, so conversions and comparisons read no table.
 public struct NepaliDate: Sendable, BitwiseCopyable, Hashable, Comparable {
   /// Days since BS 1901-01-01, 0...109211 (ALGORITHM §2).
   @usableFromInline package let serial: Int32
@@ -29,7 +29,7 @@ public struct NepaliDate: Sendable, BitwiseCopyable, Hashable, Comparable {
   /// The date `serial` days after BS 1901-01-01. `serial` must be in 0...109211.
   ///
   /// One bucket load gives the month of the bucket's first day. A 16-day bucket is shorter than
-  /// any month, so the date is in that month or the next (ADR-0002 §2).
+  /// any month, so the date is in that month or the next.
   /// `package` so `NepDatePatro` can build dates from its tables.
   @inlinable
   package init(serial: Int32) {
@@ -125,7 +125,7 @@ public struct NepaliDate: Sendable, BitwiseCopyable, Hashable, Comparable {
     return Int(CalendarData.monthStart[index + 1] - CalendarData.monthStart[index])
   }
 
-  /// The number of days in this date's BS year, 364 to 367 (D-12).
+  /// The number of days in this date's BS year, 364 to 367.
   ///
   /// It is the sum of the twelve month lengths, so it does not follow the Gregorian year.
   @inlinable

@@ -1,5 +1,5 @@
 extension NepaliDate {
-  /// Creates the BS date named by a `YYYYMMDD` integer (D-11).
+  /// Creates the BS date named by a `YYYYMMDD` integer.
   ///
   /// The integer is read as decimal year, month and day, so `20810415` is 2081-04-15. A value
   /// that does not name a valid date, including a negative value, gives `nil`. The conversion
@@ -16,7 +16,7 @@ extension NepaliDate {
     self = date
   }
 
-  /// The date as a `YYYYMMDD` integer (D-11), for example `20810415`.
+  /// The date as a `YYYYMMDD` integer, for example `20810415`.
   @inlinable
   public var ymd: Int { year * 10_000 + month * 100 + day }
 }

@@ -1,6 +1,6 @@
 # Benchmarks
 
-B1 to B8 of [`shared/spec/BENCHMARK.md`](../shared/spec/BENCHMARK.md), with B1 and B2 for the Swift
+B1 to B8 of the hub's [benchmark protocol](../shared/spec/BENCHMARK.md), with B1 and B2 for the Swift
 library selected in [`competitors.md`](competitors.md). B1 to B8 of this package are measured on the
 reference laptop under WSL 2 (run on 2026-11-16) and on GitHub runners through the `bench-full`
 workflow (dispatched on 2026-11-02, `run 41461933392`). The competitor numbers come from the macOS

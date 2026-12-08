@@ -13,7 +13,7 @@ extension Month {
     }
   }
 
-  /// The month's short name: `Shr`, and `Asa` and `Aso` for Ashad and Ashoj (D-04). Nepali has
+  /// The month's short name: `Shr`, and `Asa` and `Aso` for Ashad and Ashoj. Nepali has
   /// no customary abbreviation, so in Nepali this is the full name.
   ///
   /// - Parameter lang: The language of the name.
@@ -142,7 +142,7 @@ public func nepaliDigits(_ n: Int, minWidth: Int = 0) -> String {
 
 /// Somewhere formatted text goes. Formatters run twice through the same code: once into a
 /// `ByteCounter` to learn the exact UTF-8 size, then into the `String` after one
-/// `reserveCapacity` (ADR-0002 §4).
+/// `reserveCapacity`.
 protocol TextSink {
   mutating func appendText(_ text: String)
   mutating func appendSlice(_ text: Substring)

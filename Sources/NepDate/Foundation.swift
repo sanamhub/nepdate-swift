@@ -1,7 +1,7 @@
 #if canImport(Foundation)
   import Foundation
 
-  // `Date` and `TimeZone` interop (ADR-0001 §4). No `Calendar`, no `DateFormatter`: the floor of
+  // `Date` and `TimeZone` interop. No `Calendar`, no `DateFormatter`: the floor of
   // local seconds divided by 86,400 is a Unix day, and a Unix day minus `epochUnixDays` is a
   // serial.
 
@@ -39,7 +39,7 @@
     /// The current BS date in a time zone.
     ///
     /// When the clock is outside AD 1844-04-11 to 2143-04-15 the result is ``min`` or ``max``,
-    /// whichever is nearer, because this function can't throw (hub PORT-PLAN).
+    /// whichever is nearer, because this function can't throw.
     ///
     /// - Parameter timeZone: The zone whose calendar date is wanted. `nil` means Nepal:
     ///   `Asia/Kathmandu`, or a fixed UTC+05:45 when the zone database lacks it.
@@ -330,7 +330,7 @@
   }
 
   // `Foundation.FormatStyle` requires `Codable`. Every conformance in the module stays in every app
-  // that links the core, used or not, so this one is kept small (ADR-0006): the style is one
+  // that links the core, used or not, so this one is kept small: the style is one
   // integer. The synthesized keyed form, with a `CodingKeys` type for the style and a nested keyed
   // form per option enum, cost tens of kilobytes; an array of option names cost about 2 KB more
   // than the integer.

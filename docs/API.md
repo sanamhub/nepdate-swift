@@ -1,8 +1,8 @@
 # Public API
 
 The complete public surface of `NepDate` and `NepDatePatro`. A new public symbol changes this file
-in the same pull request. Behaviour is specified in [`shared/spec/`](../shared/spec/README.md);
-naming and errors follow [ADR-0003](adr/0003-api-conventions-errors-and-parity.md).
+in the same pull request. Behaviour follows the hub's
+[specification](https://github.com/sanamhub/nepdate/tree/main/spec).
 
 Every type is a value type and `Sendable`. The examples use `import NepDate` unless a section says
 otherwise.

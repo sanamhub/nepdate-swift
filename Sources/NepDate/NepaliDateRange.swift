@@ -70,7 +70,7 @@ public struct NepaliDateRange: RandomAccessCollection, Sendable, Hashable, Custo
   /// Every day of one BS year, Baishakh 1 to the last day of Chaitra.
   ///
   /// - Parameter year: The BS year, 1901 to 2199.
-  /// - Returns: The range; its `count` is the year's length, 364 to 367 days (D-12).
+  /// - Returns: The range; its `count` is the year's length, 364 to 367 days.
   /// - Throws: `NepDateError` with kind `.outOfRange` for a year outside 1901...2199.
   @inlinable
   public static func year(_ year: Int) throws(NepDateError) -> NepaliDateRange {

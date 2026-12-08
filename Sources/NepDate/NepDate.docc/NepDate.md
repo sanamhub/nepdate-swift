@@ -7,7 +7,7 @@ for BS 1901-01-01 to 2199-12-30 (AD 1844-04-11 to 2143-04-15).
 
 Every ``NepaliDate`` value is a valid date: the initialisers throw ``NepDateError`` instead of
 building an invalid one. A date is 8 bytes and holds both the day count since BS 1901-01-01 and the
-year, month and day, so conversion, comparison and arithmetic read no table (ADR-0002).
+year, month and day, so conversion, comparison and arithmetic read no table.
 
 ```swift
 let date = try NepaliDate(year: 2081, month: 4, day: 15)
