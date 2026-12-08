@@ -1,5 +1,5 @@
 extension NepaliDate: Codable {
-  /// Decodes a date from one string, exactly the encoded form `YYYY-MM-DD` (D-11).
+  /// Decodes a date from one string, exactly the encoded form `YYYY-MM-DD`.
   ///
   /// ``parse(_:)`` alone would also accept `2081/04/15`, so the string must round-trip through
   /// ``format(_:lang:)`` with the `s` pattern before it is accepted.
@@ -19,7 +19,7 @@ extension NepaliDate: Codable {
     self = date
   }
 
-  /// Encodes the date as a single string `"YYYY-MM-DD"` (D-11).
+  /// Encodes the date as a single string `"YYYY-MM-DD"`.
   ///
   /// - Parameter encoder: The encoder to write to.
   /// - Throws: The encoder's error.

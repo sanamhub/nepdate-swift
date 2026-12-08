@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/sanamhub/nepdate-swift/actions/workflows/ci.yml"><img src="https://github.com/sanamhub/nepdate-swift/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/sanamhub/nepdate-swift/releases"><img src="https://img.shields.io/github/v/release/sanamhub/nepdate-swift?include_prereleases&sort=semver&logo=swift" alt="Release"></a>
+  <a href="https://github.com/sanamhub/nepdate-swift/releases"><img src="https://img.shields.io/github/v/release/sanamhub/nepdate-swift?sort=semver&logo=swift" alt="Release"></a>
   <a href="https://swiftpackageindex.com/sanamhub/nepdate-swift"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fsanamhub%2Fnepdate-swift%2Fbadge%3Ftype%3Dswift-versions" alt="Swift versions"></a>
   <a href="https://swiftpackageindex.com/sanamhub/nepdate-swift"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fsanamhub%2Fnepdate-swift%2Fbadge%3Ftype%3Dplatforms" alt="Platforms"></a>
   <a href="https://github.com/sanamhub/nepdate-swift/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
@@ -24,8 +24,8 @@ in the hub [`sanamhub/nepdate`](https://github.com/sanamhub/nepdate); the C# ori
   together from one tag.
 - Built for speed: an 8-byte `NepaliDate`, conversion in two or three table reads with no loop,
   patro lookups in O(1), and no heap allocation for conversion, arithmetic, parsing or patro
-  lookups. Targets and how they are measured:
-  [ADR-0002](https://github.com/sanamhub/nepdate-swift/blob/main/docs/adr/0002-representation-and-performance.md).
+  lookups. Measured numbers are in
+  [docs/benchmarks.md](https://github.com/sanamhub/nepdate-swift/blob/main/docs/benchmarks.md).
 - Pure Swift, Swift 6 language mode, every type `Sendable`. No dependencies. The core does not need
   Foundation; `Date` interop and `FormatStyle` compile in where Foundation exists. Small enough for
   widget and watch extensions.
@@ -39,7 +39,7 @@ Nepal's solar Bikram Sambat; its months don't match. Apple has no Nepali calenda
 ([docs/competitors.md](https://github.com/sanamhub/nepdate-swift/blob/main/docs/competitors.md)).
 Use this package for Nepali dates.
 
-The API is listed in [docs/API.md](https://github.com/sanamhub/nepdate-swift/blob/main/docs/API.md) and is stable from 1.0 ([ADR-0009](https://github.com/sanamhub/nepdate/blob/main/docs/adr/0009-what-1.0-promises.md)). Tithi, public holidays and events are informational, not an official calendar.
+The API is listed in [docs/API.md](https://github.com/sanamhub/nepdate-swift/blob/main/docs/API.md) and is stable from 1.0. Tithi, public holidays and events are informational, not an official calendar.
 
 ## Install
 
@@ -254,7 +254,7 @@ products have no dependencies.
 
 The same calendar, with the same answers, for [C#](https://github.com/RajuPrasai/NepDate), [TypeScript](https://github.com/sanamhub/nepdate-typescript), [Python](https://github.com/sanamhub/nepdate-python), [PHP](https://github.com/sanamhub/nepdate-php), [Java](https://github.com/sanamhub/nepdate-java), [Dart](https://github.com/sanamhub/nepdate-dart), [Kotlin](https://github.com/sanamhub/nepdate-kotlin), [Go](https://github.com/sanamhub/nepdate-go), [C++](https://github.com/sanamhub/nepdate-cpp), [C](https://github.com/sanamhub/nepdate-c), [Rust](https://github.com/sanamhub/nepdate-rust), [Ruby](https://github.com/sanamhub/nepdate-ruby), [Zig](https://github.com/sanamhub/nepdate-zig). Every library is listed at [nepdate.com](https://nepdate.com/).
 
-For people rather than code: [MitiBar](https://nepdate.com/mitibar/) puts today's date on the Windows, macOS and Linux desktop, [patro.nepdate.com](https://patro.nepdate.com/) is the calendar on the web, and NepDate for Android and iOS is coming soon.
+For people rather than code: [MitiBar](https://nepdate.com/mitibar/) puts today's date on the Windows, macOS and Linux desktop, [patro.nepdate.com](https://patro.nepdate.com/) is the calendar on the web, and the [nepdate command-line tool](https://nepdate.com/cli/) and NepDate for Android and iOS are coming soon.
 <!-- family:end -->
 
 ## License

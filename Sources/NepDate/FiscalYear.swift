@@ -24,7 +24,7 @@ public enum Quarter: Int, Sendable, CaseIterable {
   var firstMonth: Int { (rawValue * 3) % 12 + 1 }
 }
 
-/// A Nepali fiscal year, 1 Shrawan of ``startYear`` to the end of Ashad of the next year (D-08).
+/// A Nepali fiscal year, 1 Shrawan of ``startYear`` to the end of Ashad of the next year.
 ///
 /// FY 2082/83 is `FiscalYear(startYear: 2082)`.
 public struct FiscalYear: Sendable, Hashable, Comparable {

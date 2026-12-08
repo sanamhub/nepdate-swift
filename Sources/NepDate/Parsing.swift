@@ -1,6 +1,5 @@
 // Strict and lenient parsing (PARSING §1 and §2) over the input's UTF-8 bytes. Tokens are index
-// ranges into the input, never `Substring` or `Array` values, so parsing allocates nothing
-// (ADR-0002 §5).
+// ranges into the input, never `Substring` or `Array` values, so parsing allocates nothing.
 
 /// What one character of the input is to the parsers.
 @usableFromInline
@@ -70,7 +69,7 @@ extension NepaliDate {
 
   /// Parses year, month and day in that order (PARSING §1).
   ///
-  /// Digits may be ASCII or Devanagari, mixed (D-05). The numbers are separated by any of
+  /// Digits may be ASCII or Devanagari, mixed. The numbers are separated by any of
   /// `- / . _ \ space । |`; leading, trailing and repeated separators are ignored.
   ///
   /// - Parameter string: The text, a `String` or a `Substring`.
@@ -190,7 +189,7 @@ extension NepaliDate {
   /// markers (`BS`, `वि.सं.`, ...) and `गते`, `मिति` are dropped. One month name (PARSING §3) and two
   /// numbers, of which exactly one has 4 digits, give day and year. Three numbers are read as
   /// year, month, day when the first has 4 digits, else as day, month, year when the last has.
-  /// Two-digit years are never expanded (D-06).
+  /// Two-digit years are never expanded.
   ///
   /// - Parameter string: The text, a `String` or a `Substring`.
   /// - Returns: The date.

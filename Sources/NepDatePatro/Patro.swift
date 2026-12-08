@@ -1,6 +1,6 @@
 import NepDate
 
-/// A tithi or event name: a 2-byte id into the generated name table (ADR-0002 §3).
+/// A tithi or event name: a 2-byte id into the generated name table.
 public struct Named: Sendable, Hashable {
   /// Index into `PatroData.name(_:)`.
   @usableFromInline let id: UInt16
