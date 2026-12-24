@@ -18,7 +18,8 @@
 # the repository root of that checkout. --standalone is for a scheduled run, where there is no
 # checkout of the tag: it installs the published package alone and compares one date conversion and
 # the New Year event with the text below. The --revision form is what CI runs before any tag exists:
-# same consumer, same comparison, pinned to a pushed commit instead.
+# same consumer, same comparison, pinned to a pushed commit instead; with --standalone it runs the
+# scheduled check's program against that commit, so CI catches a mistake in it before Monday does.
 #
 # --metadata reads the releases API, confirms that the tag is released, and sends a HEAD request to
 # its tarball; it downloads no package file. --manager names the package manager, and only SwiftPM
@@ -74,8 +75,8 @@ if [ -n "$revision" ]; then
     echo "verify-published: --revision needs a full 40-character commit hash"
     exit 1
   fi
-  if [ "$mode" != install ] || [ "$standalone" -ne 0 ]; then
-    echo "verify-published: --revision cannot be combined with --resolve, --metadata or --standalone"
+  if [ "$mode" != install ]; then
+    echo "verify-published: --revision cannot be combined with --resolve or --metadata"
     exit 2
   fi
   version="$revision"
@@ -181,7 +182,8 @@ import NepDatePatro
 
 let date = (try? NepaliDate(year: 2081, month: 4, day: 15)) ?? .min
 let ad = date.gregorian
-print("date: \(date) -> AD \(ad.year)-\(ad.month)-\(ad.day)")
+func two(_ value: Int) -> String { value < 10 ? "0\(value)" : "\(value)" }
+print("date: \(date) -> AD \(ad.year)-\(two(ad.month))-\(two(ad.day))")
 
 let newYear = (try? NepaliDate(year: 2081, month: 1, day: 1)) ?? .min
 let events = newYear.calendarInfo.events.map { $0.english }
